@@ -1,0 +1,30 @@
+{
+  "name": "radix-protocol",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harshavardhanhc46-sys/radix.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/harshavardhanhc46-sys/radix/issues"
+  },
+  "homepage": "https://github.com/harshavardhanhc46-sys/radix#readme",
+  "dependencies": {
+    "@google-cloud/translate": "^9.3.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "ml-isolation-forest": "^0.1.0",
+    "mongoose": "^9.4.1",
+    "multer": "^2.1.1",
+    "tesseract.js": "^7.0.0"
+  }
+}
